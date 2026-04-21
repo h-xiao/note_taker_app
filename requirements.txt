@@ -1,0 +1,3 @@
+# Root convenience file for local setup.
+# Installs backend Python dependencies from the project root.
+-r backend/requirements.txt

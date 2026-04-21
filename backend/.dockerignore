@@ -1,0 +1,7 @@
+.env
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+uvicorn_test_out.log
+uvicorn_test_err.log
